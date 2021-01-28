@@ -12,4 +12,4 @@ The user can interact with this application by the following actions:
 
 ● Listen to any part of the song with the scroll bar.
 
-This repository contains all Frontend programming. Everything GUI related is here.
+This repository contains all Frontend programming. Everything related to GUI is here.
