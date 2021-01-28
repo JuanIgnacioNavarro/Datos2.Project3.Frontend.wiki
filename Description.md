@@ -11,3 +11,5 @@ The user can interact with this application by the following actions:
 ● Play previous and next songs.
 
 ● Listen to any part of the song with the scroll bar.
+
+This repository contains all Frontend programming. Everything GUI related is here.
